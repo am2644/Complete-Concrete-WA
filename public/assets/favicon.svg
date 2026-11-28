@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Complete Concrete WA">
+  <defs>
+    <clipPath id="ccwa-fav-tile">
+      <rect width="96" height="96" rx="22" />
+    </clipPath>
+  </defs>
+  <rect width="96" height="96" rx="22" fill="#232C31" />
+  <rect x="0.9" y="0.9" width="94.2" height="94.2" rx="21.4" fill="none" stroke="#46535A" stroke-width="1.8" />
+  <g clip-path="url(#ccwa-fav-tile)">
+    <circle cx="14" cy="20" r="3" fill="#F2F1ED" opacity="0.4" />
+    <circle cx="28" cy="11" r="1.9" fill="#F2F1ED" opacity="0.26" />
+    <circle cx="48" cy="16" r="1.5" fill="#F2F1ED" opacity="0.22" />
+    <circle cx="78" cy="15" r="2.4" fill="#F2F1ED" opacity="0.32" />
+    <circle cx="88" cy="30" r="1.6" fill="#F2F1ED" opacity="0.26" />
+    <circle cx="12" cy="56" r="1.8" fill="#F2F1ED" opacity="0.3" />
+    <circle cx="84" cy="54" r="3" fill="#F2F1ED" opacity="0.22" />
+    <circle cx="90" cy="72" r="1.6" fill="#F2F1ED" opacity="0.3" />
+    <circle cx="20" cy="86" r="2.5" fill="#F2F1ED" opacity="0.28" />
+    <circle cx="40" cy="92" r="1.7" fill="#F2F1ED" opacity="0.24" />
+    <circle cx="66" cy="88" r="2.2" fill="#F2F1ED" opacity="0.3" />
+    <circle cx="82" cy="84" r="1.5" fill="#F2F1ED" opacity="0.24" />
+    <circle cx="74" cy="38" r="2" fill="#F26B21" opacity="0.9" />
+    <circle cx="16" cy="40" r="1.5" fill="#F26B21" opacity="0.75" />
+    <circle cx="88" cy="92" r="1.7" fill="#F26B21" opacity="0.8" />
+  </g>
+  <text x="48" y="66" text-anchor="middle" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="42" letter-spacing="-3" fill="#F2F1ED">C</text>
+  <text x="68" y="66" text-anchor="middle" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="42" letter-spacing="-3" fill="#F26B21">C</text>
+</svg>

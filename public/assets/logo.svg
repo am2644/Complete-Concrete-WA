@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 100" role="img" aria-label="Complete Concrete WA">
+  <defs>
+    <clipPath id="ccwa-tile">
+      <rect x="4" y="6" width="88" height="88" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g>
+    <rect x="4" y="6" width="88" height="88" rx="20" fill="#232C31" />
+    <rect x="4.75" y="6.75" width="86.5" height="86.5" rx="19.25" fill="none" stroke="#46535A" stroke-width="1.5" />
+    <g clip-path="url(#ccwa-tile)">
+      <circle cx="17" cy="22" r="2.8" fill="#F2F1ED" opacity="0.42" />
+      <circle cx="28" cy="14" r="1.8" fill="#F2F1ED" opacity="0.28" />
+      <circle cx="44" cy="19" r="1.4" fill="#F2F1ED" opacity="0.22" />
+      <circle cx="71" cy="16" r="2.3" fill="#F2F1ED" opacity="0.34" />
+      <circle cx="83" cy="27" r="1.6" fill="#F2F1ED" opacity="0.26" />
+      <circle cx="15" cy="52" r="1.7" fill="#F2F1ED" opacity="0.3" />
+      <circle cx="79" cy="48" r="2.9" fill="#F2F1ED" opacity="0.22" />
+      <circle cx="86" cy="64" r="1.5" fill="#F2F1ED" opacity="0.3" />
+      <circle cx="22" cy="80" r="2.4" fill="#F2F1ED" opacity="0.28" />
+      <circle cx="38" cy="86" r="1.6" fill="#F2F1ED" opacity="0.24" />
+      <circle cx="62" cy="83" r="2.1" fill="#F2F1ED" opacity="0.3" />
+      <circle cx="78" cy="78" r="1.5" fill="#F2F1ED" opacity="0.24" />
+      <circle cx="70" cy="35" r="1.9" fill="#F26B21" opacity="0.85" />
+      <circle cx="18" cy="37" r="1.4" fill="#F26B21" opacity="0.7" />
+      <circle cx="84" cy="86" r="1.6" fill="#F26B21" opacity="0.75" />
+    </g>
+    <text x="48" y="65" text-anchor="middle" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="38" letter-spacing="-2.5" fill="#F2F1ED">C</text>
+    <text x="66" y="65" text-anchor="middle" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="38" letter-spacing="-2.5" fill="#F26B21">C</text>
+  </g>
+
+  <text x="116" y="45" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="34" letter-spacing="1" fill="#F2F1ED">COMPLETE</text>
+  <text x="116" y="79" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="26" letter-spacing="2" fill="#B9C2C6">CONCRETE</text>
+  <text x="318" y="79" font-family="'Arial Black', 'Liberation Sans', Arial, Helvetica, sans-serif" font-weight="900" font-size="26" letter-spacing="0" fill="#F26B21">WA</text>
+</svg>

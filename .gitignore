@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+build/
+
+# local env files
+.env
+.env*.local
+
+# typescript build info
+*.tsbuildinfo
+
+# logs and OS files
+*.log
+.DS_Store
+
+# local tooling
+.claude/
+.vscode/
+.idea/
+
+# source exports — business info is seeded into prisma/dev.db
+google-maps-export/
+instagram-export/
+
+# vercel
+.vercel
