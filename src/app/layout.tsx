@@ -1,17 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Oswald } from "next/font/google";
+import localFont from "next/font/local";
 import IconSprite from "@/components/site/IconSprite";
 import { assetUrl } from "@/lib/site";
 import "./globals.css";
 
-const oswald = Oswald({
-  subsets: ["latin"],
+const oswald = localFont({
+  src: "./fonts/Oswald-latin.woff2",
+  weight: "200 700",
   variable: "--font-oswald",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/Inter-latin.woff2",
+  weight: "100 900",
   variable: "--font-inter",
   display: "swap",
 });
